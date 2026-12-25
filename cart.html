@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>السلة | دوو</title>
+<meta name="description" content="سلة الطلبات في متجر دوو.">
+<meta name="theme-color" content="#ffffff">
+<meta property="og:title" content="السلة | دوو">
+<meta property="og:description" content="سلة الطلبات في متجر دوو.">
+<meta property="og:image" content="https://laylashams5.github.io/doo/assets/og-book.jpg">
+<meta property="og:url" content="https://laylashams5.github.io/doo/cart.html">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:locale" content="ar_AE">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/alexandria-arabic-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">إلى المحتوى</a>
+<header class="head">
+  <div class="wrap head-in">
+    <a class="logo" href="index.html" aria-label="دوو، الصفحة الرئيسية"><img src="assets/logo.webp" width="420" height="180" alt="DoO"></a>
+    <nav aria-label="أقسام المتجر"><a href="booklet.html">كتيب التلوين</a><a href="workshop.html">الورش</a><a href="index.html#episode">الحلقة</a></nav>
+    <a class="cart" href="cart.html" aria-current=page><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1.2 12H6.2zM9 8V6.5a3 3 0 0 1 6 0V8"/></svg>السلة <b data-count>0</b></a>
+  </div>
+</header>
+
+<main id="main">
+  <section class="wrap basket">
+    <h1>السلة</h1>
+    <div data-empty><p>سلتكِ فاضية.</p><a class="btn" href="index.html#shop">شوفي المنتجات</a></div>
+    <div data-full hidden>
+      <ul class="lines" data-lines></ul>
+      <p class="total"><span>المجموع</span><b data-total></b></p>
+      <div class="msg"><span>رسالة الطلب</span><p data-order></p></div>
+      <a class="btn wide" data-send href="https://wa.me/971509179120" target="_blank" rel="noopener">أرسلي الطلب على الواتساب</a>
+      <p class="tiny">يفتح الواتساب والرسالة مكتوبة، وما تنرسل إلا إذا ضغطتِ إرسال. ما فيه دفع هنا.</p>
+      <a class="link" href="index.html#shop">كمّلي التسوق</a>
+    </div>
+    <noscript><p>السلة تحتاج جافاسكربت. اطلبي مباشرة من الواتساب في آخر الصفحة.</p></noscript>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <img src="assets/logo.webp" width="420" height="180" loading="lazy" alt="DoO">
+    <p>منتجات وتجارب إبداعية للصديقات والأمهات والأزواج والعائلات. عجمان والشارقة.</p>
+    <ul>
+      <li><a href="https://www.instagram.com/doo.moments" target="_blank" rel="noopener">إنستقرام</a></li>
+      <li><a href="https://www.tiktok.com/@doo.moments" target="_blank" rel="noopener">تيك توك</a></li>
+      <li><a data-wa="" href="https://wa.me/971509179120" target="_blank" rel="noopener">واتساب</a></li>
+    </ul>
+  </div>
+</footer>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
